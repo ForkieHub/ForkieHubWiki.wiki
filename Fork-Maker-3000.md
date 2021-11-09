@@ -25,7 +25,7 @@ STATUS_FATAL_APP_EXIT
 STATUS_ACCESS_VIOLATION
 STATUS_DISK_CORRUPT_ERROR
 STATUS_SYSTEM_PROCESS_TERMINATED
-------------------------------------------------------------------
+
 Options for GDI: MAY CHANGE LATER
 
 TUNNEL EFFECT (Trial/Premium)
