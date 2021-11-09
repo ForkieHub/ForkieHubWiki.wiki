@@ -26,4 +26,4 @@ ForkieHub creates their Twitter account.
 
 # Future
 
-ForkieHub will create Fork Maker 2000 Premium and Fork Maker 3000 3.0
+ForkieHub will create Fork Maker 3000 2.0 Premium and Fork Maker 3000 3.0 Trial/Premium
