@@ -2,6 +2,10 @@
 
 The timeline of events that happened.
 
+# 1946
+
+ForkieHub supposedly exists in 1946 as described in Fork Maker 3000 v1.0.
+
 # January 2021
 
 ForkieHub is created, ForkieHub creates a series of CollabVM-related software.
