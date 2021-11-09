@@ -9,3 +9,6 @@ Machine #1: Windows XP
 Machine #2: Windows Vista PE
 
 Machine #3: Linux
+
+
+The service will be based on VirtualXP
