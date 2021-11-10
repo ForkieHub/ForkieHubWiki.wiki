@@ -1,6 +1,6 @@
 # ForkieBox 2
 
-ForkieBox 2 is an upcoming service with an unknown release date that will allow users to control actual operating systems within a web browser.
+ForkieBox 2 is a service that allows users to control actual operating systems within a web browser. It was released on November 9th, 2021.
 
 Machines (as of Nov 10):
 
@@ -10,6 +10,10 @@ Machines (as of Nov 10):
 # Demo
 
 A demo of ForkieBox 2 was released on the same day as the reveal.
+
+# FreeVM
+
+FreeVM, a ForkieHub service is used to host the Windows 7 VM.
 
 # Changes
 
