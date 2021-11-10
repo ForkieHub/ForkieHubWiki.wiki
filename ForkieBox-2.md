@@ -2,13 +2,10 @@
 
 ForkieBox 2 is an upcoming service with an unknown release date that will allow users to control actual operating systems within a web browser.
 
-Planned machines:
+Machines (as of Nov 10):
 
-Machine #1: Windows XP
-
-Machine #2: Windows Vista PE
-
-Machine #3: Linux
+#1: TinyCore Linux
+#2: Windows 7 PE (FreeVM)
 
 # Demo
 
